@@ -3,34 +3,38 @@
 > **This is fictional demo data** (Jordan Rivera). Replace every field with your own. The AI uses this to ground mock interviews and prep docs — accuracy matters.
 
 ## Basics
-- **Name:** Jordan Rivera
-- **Current title:** Director of Product, Growth & Monetization — Northwind (Series C B2B SaaS, ~600 people)
-- **Targeting:** VP Product / Head of Product at growth-stage B2B SaaS
-- **Location / constraints:** Remote-first; open to hybrid in SF or NYC
+- **Name:** Manasa Rajan
+- **Current title:** Lead Product Manager, Technical — Mastercard Inc (Enterprise B2B SaaS, ~40,000 people)
+- **Targeting:** Principal Product Manager / Staff Product Manager / Lead Product Manager at growth-stage/enterprise B2B SaaS
+- **Location / constraints:** Remote-first; open to hybrid in Atlanta
 
 ## Career summary
-A product leader with ~12 years of experience spanning growth, monetization, and platform. Known for turning around stalled bets and building durable cross-functional operating rhythms.
+Lead Product Manager  with 13+ years building enterprise platforms, most recently spanning MarTech & AI. I operate at the intersection of executive strategy and technical execution, owning end-to-end product delivery while driving measurable business outcomes. An active practitioner in AI-driven development, I leverage Claude, Replit, & Figma Make to rapidly prototype, and am currently developing a progressive web app to deepen my understanding of full-stack system dynamics from the ground up. I bring a combination of enterprise platform leadership and ground-up product instincts that modern AI initiatives demand.
 
-**Northwind (2021–present) — Director of Product, Growth & Monetization**
-- Owns a ~$80M ARR product line and the pricing/packaging roadmap across 6 products.
-- Led a packaging overhaul that lifted paid conversion from 2.1% → 3.4% and net revenue retention from 108% → 121%.
-- Built the experimentation practice (from ad-hoc to ~40 live experiments/quarter).
 
-**Brightline (2016–2021) — Senior PM → Group PM, Activation**
-- Rebuilt onboarding; raised new-user activation 28% and cut time-to-value from 9 days to 2.
-- Led a 5-PM pod across activation, billing, and notifications.
+**Mastercard (2023–present) — Lead Product Manager, MarTech**
+- Currently own the end-to-end Lead Generation Platform for global marketing teams, encompassing Forms-as-a-Service and Lead Service infrastructure; and drive adoption across marketing workflows to support high-volume campaign lead capture.
+- Developed a Knowledge-Retrieval Agent for Branding (Brand Assistant) for global employees and agencies, targeting a 25% reduction in manual branding inquiries to enable the Brand team to focus on high-value creative strategy.
+- Spearheaded the unification of ~90 regional sites into a single customer-facing platform, achieving an 83% improvement in time-to-market for global web content.
 
-**Earlier:** Associate PM and analyst roles at a marketplace startup; began career in management consulting.
+**Redesign Health (2022–2022) — Lead PM, Startup Incubator**
+- Product Manager in 2 startup incubator pods for two healthcare ventures.
+
+**Deloitte Consulting (2016–2022) — Junior -> Senior PM, Innovation Lab**
+- Managed a 150+ cross-functional org to launch and scale a state-based health insurance marketplace.
+- Spearheaded high-growth B2B SaaS products from development, through multiple million dollar sales to enterprise customers, to successful acquisition.
+
+**Earlier:** Associate PM and analyst roles at tech consulting.
 
 ## Education
-- MBA, [University]; BS in Economics, [University]
+- BS in Management Inforamtion Systems, [Rutgers]
 
 ## Strengths (what to lean on)
-- Monetization & pricing depth; quantitative, experiment-driven
+- Managing massive tech consolidations & achieving quantifiable effciencies
 - Turning around stalled initiatives and creating decision clarity
-- Cross-functional influence without authority (finance, sales, eng)
+- Cross-functional influence without authority (marketing, stakeholders, engineering)
 
 ## Watch-outs (objections to preempt)
 - Mostly B2B SaaS — be ready for "can you operate in consumer / a different model?"
-- Director title while targeting VP — show VP-level scope and ownership, not just execution
-- Has not managed a 50+ person org — frame scope via program leadership and outcomes
+- Lead title while targeting people-management roles — show people-management capabilities, player-coach abilities, not just roadmap ownership
+- Does not have revenue driving numbers on resume - frame around empowering other teams and enabling their revenue
