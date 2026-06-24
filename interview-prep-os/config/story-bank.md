@@ -6,33 +6,33 @@ Tag each story with the competencies it covers (see `Knowledge/Reference/compete
 
 ---
 
-## 1. Packaging overhaul turnaround
-**Competencies:** Strategy · Cross-functional influence · P&L/outcomes
-- **S:** Northwind's pricing was fragmented across 6 products; paid conversion stalled at 2.1% and the last overhaul attempt had died in committee.
-- **T:** Get exec alignment, then design and ship a unified packaging model without tanking revenue.
-- **A:** Reframed the decision as two-sided risk; embedded finance into the working group; tested on net-new users first using total gross profit (not just conversion) as the success metric.
-- **R:** Conversion 2.1% → 3.4%, NRR 108% → 121%; finance lead became the program's biggest advocate.
+## 1. Asset consolidation
+**Competencies:** Strategy · Cross-functional influence
+- **S:** Paying for multiple DAMs that have similar functions.
+- **T:** Consolidate the assets into 1 tool, reduce spend on Aprimo since we are also paying for Workfront & AEM.
+- **A:** Reframed the task as scalable capability; interviewed 35 people across different teams spread across the world to understand their current usage. Marketing teams assets were spread across 14 different tools (CMS, DAMs, Creative tools).
+- **R:** Migrated assets off Aprimo for pilot set of programs. Created the path for other programs to migrate, created a vision for how asset consolidation into 1 platform could enable new AI capabilities (AI training for brand assets).
 
 ## 2. Creating decision rights from chaos
 **Competencies:** Leadership · Ambiguity · Influence without authority
-- **S:** 15+ leaders each believed they were the decision-maker on the pricing program; churn was paralyzing the team.
-- **T:** Establish clear decision rights without alienating stakeholders.
-- **A:** Proposed a 3-person decision body to the CPO; built weekly reviews to keep others informed/consulted.
-- **R:** Decision latency dropped from weeks to days; program shipped on its revised timeline.
+- **S:** Mid-year re-prioritization exercise.
+- **T:** Establish clear priority based on Impact, Need, Strategy, Timing/Criticality & Effort.
+- **A:** Proposed my priority order based on those pillars of prioritization, provided must-haves that we had to account for in our scope.
+- **R:** Decision latency dropped from weeks to days; got alignment from stakeholders on what it the best priority order, and understanding on effort.
 
 ## 3. Onboarding rebuild (activation)
 **Competencies:** Execution · Customer focus · Outcomes
-- **S:** New-user activation was stuck; time-to-value was 9 days.
-- **T:** Rebuild onboarding to get users to value faster.
-- **A:** Ran discovery, instrumented the funnel, shipped a progressive-onboarding redesign with eng and design.
-- **R:** Activation +28%; time-to-value 9 days → 2.
+- **S:** Brand Assistant: Nearing our comms launch date, and a lot of random team outages meant that we may not be able to do proper UAT on time. Multiple stakeholers were willing to forego the testing window.
+- **T:** Pushed to ensure we had a testing cycle done.
+- **A:** Spaced out the testing cycles, learned a major flaw in the code that occurs during push to prod (insert instead of upsert), shipped a fix to lower environment within a week (in time for the 2nd testing window).
+- **R:** Significant improvement to Agent responses after fixing the upsert code for knowledge indexing. Improvement in user testing feedback well.
 
 ## 4. The setback story
 **Competencies:** Resilience · Judgment
-- **S:** A pricing experiment showed a conversion lift but quietly degraded gross margin.
-- **T:** Decide whether to roll out under EOY pressure.
-- **A:** Paused, traced it to a processing-rate assumption, redesigned the guardrail metric, re-ran.
-- **R:** Avoided a margin-negative launch; the guardrail became standard practice.
+- **S:** Brand Assistant launch - after 2nd testing cycle, there was a broader check with stakeholders about the 'cold start' of brand assistant. 
+- **T:** I was not sold on leaving cold start off, since the delay to the user's first response is so long. Turns out the stakeholders agreed.
+- **A:** Due to additional feedback by stakeholders, we were able to decide to eat that added cost of 25k for turning off cold start.
+- **R:** Avoided a loss-in-conversion launch; with the agreement with dev that we would look for other options to avoid this 24k cost.
 
 ## 5. Influencing a skeptical exec
 **Competencies:** Influence without authority · Communication
