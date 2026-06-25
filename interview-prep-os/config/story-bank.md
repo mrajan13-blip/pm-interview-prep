@@ -32,21 +32,21 @@ Tag each story with the competencies it covers (see `Knowledge/Reference/compete
 - **S:** Brand Assistant launch - after 2nd testing cycle, there was a broader check with stakeholders about the 'cold start' of brand assistant. 
 - **T:** I was not sold on leaving cold start off, since the delay to the user's first response is so long. Turns out the stakeholders agreed.
 - **A:** Due to additional feedback by stakeholders, we were able to decide to eat that added cost of 25k for turning off cold start.
-- **R:** Avoided a loss-in-conversion launch; with the agreement with dev that we would look for other options to avoid this 24k cost.
+- **R:** Avoided a loss-in-conversion during launch; with the agreement with dev that we would look for other options to avoid this 24k cost.
 
-## 5. Influencing a skeptical exec
+## 5. Influencing a stakeholder
 **Competencies:** Influence without authority · Communication
-- **S:** Head of Sales feared the new model would degrade ARPU for managed accounts.
+- **S:** Mid-year reprioritization, was asked to make sure that the stakeholders provided their priority so we could ensure Q3 backlog was prioritized.
 - **T:** Bring them along without watering down the strategy.
-- **A:** Ran a sales beta on real accounts; used the findings to shape deal-desk guidance.
-- **R:** Sales shifted from blocker to partner; beta insights improved the GTM plan.
+- **A:** Focused the stakeholder to be true to the actual impact on the market. Very easy to say global impact because of the site being global, but focused in on the top 3-5 markets to show that the impact is slightly lower, and therefore the scoring would also be lower.
+- **R:** Got a more rational product value score that could be used to prioritize across our roadmap.
 
-## 6. Scaling impact beyond my team
+## 6. Scaling beyond my team
 **Competencies:** Scale · Leadership
-- **S:** Experimentation was ad-hoc across product.
-- **T:** Make the whole org faster at learning, not just my pod.
-- **A:** Built a lightweight experiment review and a shared metrics framework; coached other PMs.
-- **R:** From sporadic tests to ~40 live experiments/quarter org-wide.
+- **S:** There were two key tools that I helped enable (Workfront & DAM) with the direct investment of Marketing where we realized that no matter how many check-ins I did or hand-holding, the marketing team were not adopting thoes tools.
+- **T:** Enable the whole org to have better conversations about adoption.
+- **A:** Built a framework and presented to the marketing org the different downstream impacts of not making adoption/post prod launch follow-through a priority, as well as created a case for them to choose an adoption lead on the marketing side.
+- **R:** Went from no buy-in from stakeholders to having an adoption focused lead on the Marketing side that was fully engaged and led the launch comms for the Brand Assistant.
 
 ---
 
